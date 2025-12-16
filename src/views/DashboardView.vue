@@ -10,7 +10,7 @@ import { useTranslation } from '@/composables/useTranslation'
 import BirthdayCard from '@/components/BirthdayCard.vue'
 import BaseButton from '@/components/ui/BaseButton.vue'
 import BaseCard from '@/components/ui/BaseCard.vue'
-import { PhHouse, PhCake, PhPlus, PhFlower } from '@phosphor-icons/vue'
+import { PhHouse, PhCake, PhPlus, PhHeartStraight } from '@phosphor-icons/vue'
 
 // Inyección de dependencias
 const router = useRouter()
@@ -55,7 +55,7 @@ function handleCardClick(contact) {
       <!-- Sin cumpleaños -->
       <BaseCard v-else-if="!store.nextBirthday" variant="elevated" class="dashboard__empty">
         <div class="dashboard__empty-content">
-          <PhFlower :size="64" weight="duotone" class="dashboard__empty-icon" />
+          <PhHeartStraight :size="64" weight="duotone" class="dashboard__empty-icon" />
           <h2>{{ t('dashboard.noBirthdays') }}</h2>
           <p>{{ t('dashboard.addFirst') }}</p>
           <BaseButton @click="handleAddNew">
@@ -162,12 +162,15 @@ function handleCardClick(contact) {
 
 .dashboard__empty-content {
   padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .dashboard__empty-icon {
   color: var(--color-melon);
   display: block;
-  margin-bottom: var(--space-md);
+  margin: 0 auto;
 }
 
 .dashboard__empty-content h2 {
