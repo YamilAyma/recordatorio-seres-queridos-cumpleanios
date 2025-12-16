@@ -1,0 +1,110 @@
+{
+  "app": {
+    "title": "Seres Queridos",
+    "subtitle": "Recordatorio de Cumpleaños"
+  },
+  "nav": {
+    "home": "Inicio",
+    "list": "Cumpleaños",
+    "add": "Agregar"
+  },
+  "dashboard": {
+    "nextBirthday": "Próximo Cumpleaños",
+    "daysRemaining": "{days} días restantes",
+    "daysRemainingOne": "1 día restante",
+    "today": "¡Es hoy!",
+    "tomorrow": "¡Es mañana!",
+    "turnsYears": "Cumple {age} años",
+    "turnsYearsToday": "¡Cumple {age} años hoy!",
+    "noBirthdays": "No hay cumpleaños registrados",
+    "addFirst": "Agrega tu primer cumpleaños",
+    "viewAll": "Ver todos"
+  },
+  "register": {
+    "title": "Nuevo Cumpleaños",
+    "editTitle": "Editar Cumpleaños",
+    "step": "Paso {current} de {total}",
+    "stepName": {
+      "title": "¿A quién quieres recordar?",
+      "subtitle": "Escribe el nombre de esa persona especial",
+      "placeholder": "Nombre completo",
+      "hint": "Por ejemplo: María García"
+    },
+    "stepBirthday": {
+      "title": "¿Cuándo nació?",
+      "subtitle": "La fecha de su cumpleaños",
+      "day": "Día",
+      "month": "Mes",
+      "year": "Año",
+      "months": [
+        "Enero", "Febrero", "Marzo", "Abril",
+        "Mayo", "Junio", "Julio", "Agosto",
+        "Septiembre", "Octubre", "Noviembre", "Diciembre"
+      ]
+    },
+    "stepNotes": {
+      "title": "¿Algo especial que recordar?",
+      "subtitle": "Opcional, pero útil para regalos",
+      "placeholder": "Le gusta el té de lavanda, colecciona plantas...",
+      "hint": "Consejos: gustos, tallas, alergias, hobbies"
+    },
+    "actions": {
+      "next": "Continuar",
+      "back": "Volver",
+      "finish": "Guardar",
+      "saving": "Guardando..."
+    },
+    "success": {
+      "title": "¡Listo!",
+      "message": "Cumpleaños guardado con éxito",
+      "addAnother": "Agregar otro",
+      "goToList": "Ver lista"
+    }
+  },
+  "list": {
+    "title": "Todos los Cumpleaños",
+    "searchPlaceholder": "Buscar por nombre...",
+    "age": "{age} años",
+    "empty": "Aún no has agregado a nadie",
+    "emptySearch": "No se encontraron resultados para \"{query}\"",
+    "upcoming": "Próximos",
+    "past": "Pasados este año"
+  },
+  "card": {
+    "daysLeft": "{days} días",
+    "daysLeftOne": "1 día",
+    "today": "¡Hoy!",
+    "age": "{age} años"
+  },
+  "actions": {
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "close": "Cerrar"
+  },
+  "modal": {
+    "deleteTitle": "¿Eliminar este cumpleaños?",
+    "deleteMessage": "Se eliminará a {name} de tu lista. Esta acción no se puede deshacer.",
+    "confirm": "Sí, eliminar",
+    "cancel": "Cancelar"
+  },
+  "errors": {
+    "nameRequired": "El nombre es obligatorio",
+    "nameTooShort": "El nombre debe tener al menos 2 caracteres",
+    "dateRequired": "La fecha es obligatoria",
+    "dayRequired": "Selecciona el día",
+    "monthRequired": "Selecciona el mes",
+    "yearRequired": "Selecciona el año",
+    "invalidDate": "La fecha no es válida",
+    "futureDate": "La fecha no puede ser en el futuro",
+    "generic": "Ocurrió un error. Intenta de nuevo."
+  },
+  "accessibility": {
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "goBack": "Volver atrás",
+    "nextStep": "Siguiente paso",
+    "previousStep": "Paso anterior"
+  }
+}
